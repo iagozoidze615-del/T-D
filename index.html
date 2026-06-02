@@ -1,0 +1,399 @@
+﻿<!DOCTYPE html>
+<html lang="ka">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="თათია და დათუნა - სიყვარულის ისტორია, მოგონებები, სურვილები და საერთო მომავალი.">
+  <meta name="keywords" content="თათია და დათუნა, სიყვარული, მოგონებები, სურვილები, გულწრფელი ისტორია">
+  <meta property="og:title" content="თათია და დათუნა - სიყვარულის ისტორია">
+  <meta property="og:description" content="ნათელი მოგონებები, სასიამოვნება და გულიდან გამოსული სურვილები თათიამდე და დათუნას შესახებ.">
+  <meta property="og:type" content="website">
+  <meta name="theme-color" content="#e91e63">
+  <title>თათია და დათუნა - სიყვარულის ისტორია</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <div class="logo">💕 თათია & დათუნა</div>
+        <div class="subtitle">სიყვარულის ფეხის ანბანი</div>
+      </div>
+      <button type="button" class="nav-toggle" aria-label="მენიუს გახსნა">☰</button>
+      <nav class="main-nav" aria-label="მთავარი ნავიგაცია">
+        <a href="#about">ჩვენ შესახებ</a>
+        <a href="#story">მოგონებები</a>
+        <a href="#gallery">ფოტოები</a>
+        <a href="#wishes">სურვილები</a>
+        <a href="#future">მომავალი</a>
+      </nav>
+      <button type="button" class="theme-toggle" aria-label="თემის შეცვლა">🌙</button>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section id="hero" class="hero-section">
+      <div class="hero-overlay"></div>
+      <div class="hero-particle hero-particle--1"></div>
+      <div class="hero-particle hero-particle--2"></div>
+      <div class="hero-particle hero-particle--3"></div>
+      <div class="heart heart--top-left">♥</div>
+      <div class="heart heart--top-right">♥</div>
+      <div class="heart heart--bottom-left">♥</div>
+      <div class="container hero-inner">
+        <div class="hero-copy reveal">
+          <span class="eyebrow">სიყვარულის ეპიკური ფორტეპიანო</span>
+          <h1>თათია და დათუნა</h1>
+          <p>ორი გულის ერთი უსაზღვრო სიყვარულის ისტორია, რომელიც ყოველდღე უფრო ძლიერია.</p>
+          <div class="hero-actions">
+            <a href="#about" class="cta-button">ჩვენი ისტორია</a>
+            <a href="#gallery" class="ghost-button">ფოტოებით დავიწყოთ</a>
+          </div>
+        </div>
+
+        <div class="hero-badges reveal delay-1">
+          <div class="badge">
+            <strong>145+</strong>
+            <span>მოგონებები</span>
+          </div>
+          <div class="badge">
+            <strong>320</strong>
+            <span>დღე ერთად</span>
+          </div>
+          <div class="badge">
+            <strong>25</strong>
+            <span>დასაწყისი თავგადასავლები</span>
+          </div>
+        </div>
+        <div class="hero-countdown reveal delay-2">
+          <div class="countdown-card">
+            <div class="countdown-label" id="countdownLabel">მომავალი განსაკუთრებული დღე</div>
+            <div class="countdown-grid">
+              <div>
+                <strong id="countdownDays">00</strong>
+                <span>დღე</span>
+              </div>
+              <div>
+                <strong id="countdownHours">00</strong>
+                <span>საათი</span>
+              </div>
+              <div>
+                <strong id="countdownMinutes">00</strong>
+                <span>წუთი</span>
+              </div>
+              <div>
+                <strong id="countdownSeconds">00</strong>
+                <span>წამი</span>
+              </div>
+            </div>
+            <div class="countdown-editor">
+              <div class="form-group">
+                <label for="specialEventName">ღონისძიების სახელი</label>
+                <input type="text" id="specialEventName" maxlength="50" placeholder="მაგ: ჩვენი ერთად ყოფნის წელი" />
+              </div>
+              <div class="form-group">
+                <label for="specialEventDate">საიუბილეო თარიღი</label>
+                <input type="date" id="specialEventDate" />
+              </div>
+              <button type="button" class="submit-btn" id="specialEventSaveBtn">შენახვა</button>
+              <p class="countdown-hint">შეინახე შენი მთავარი დღე და ის იხილება რეალურ დროში.</p>
+              <p class="countdown-status" id="countdownStatus" aria-live="polite"></p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="section about-section reveal">
+      <div class="container">
+        <h2>ჩვენ შესახებ</h2>
+        <div class="about-grid">
+          <div class="about-text">
+            <h3>ჩვენი სიყვარულის დასაწყისი</h3>
+            <p>თათია და დათუნა ერთმანეთს შემთხვევით შეხვდნენ, მაგრამ მათი კავშირი იმდენად ორგანული და მყარი აღმოჩნდა, რომ დღემდე არ წყდება.</p>
+            <p>სიყვარული მათში აერთიანებს ნდობას, ერთგულებას და სიხარულს — ყოველდღე უფრო მეტად იზრდება და აძლიერებს მათ გზას.</p>
+            <h3 class="subsection-title">ჩვენი ღირებულებები</h3>
+            <ul class="timeline">
+              <li><strong>სიყვარული:</strong> საფუძველი და მიზანი</li>
+              <li><strong>ნდობა:</strong> ყოველი ნაბიჯის ერთადერთი ამჩნევი გზამკვლევი</li>
+              <li><strong>თანამშრომლობა:</strong> ძალა, რომელსაც ისინი ერთად ქმნიან</li>
+              <li><strong>ოცნებები:</strong> საერთო მიზნები და ვნებები, რომლებიც რეალობად იქცევა</li>
+            </ul>
+          </div>
+          <div class="about-visual reveal delay-1">
+            <div class="visual-mask">
+              <span>📷</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="story" class="section story-section reveal">
+      <div class="container">
+        <h2>ნათელი მოგონებები</h2>
+        <div class="story-grid">
+          <article class="story-card">
+            <div class="story-icon">🌄</div>
+            <h3>პირველი მოგზაურობა</h3>
+            <p>მათი პირველი საერთო მოგზაურობა დაუვიწყარი იყო — გული აუჩქარდათ ულამაზესი სილამაზის წინაშე.</p>
+          </article>
+          <article class="story-card">
+            <div class="story-icon">💫</div>
+            <h3>მართლაც ანათებენ</h3>
+            <p>სიყვარულის პატარა იდუმალებები, რომლებიც ყოველდღიურად ერთად გაზიარეს, მათ ურთიერთობას უფრო მეტად გაახალისა.</p>
+          </article>
+          <article class="story-card">
+            <div class="story-icon">🎉</div>
+            <h3>ბედნიერი წუთები</h3>
+            <p>კოლექტიურად დაგროვილი მომენტები დღეს ქმნის უთვალავი ახალი გეგმასა და ოცნებას.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="timeline" class="section timeline-section reveal delay-2">
+      <div class="container">
+        <div class="timeline-header">
+          <h2>ჩვენი გზა</h2>
+          <p>მომვითხარეთ ოთხი მნიშვნელოვანი ეტაპი, რომლებიც თათიასა და დათუნას სიყვარულს კიდევ უფრო გაძლიერდნენ.</p>
+        </div>
+        <div class="timeline-list">
+          <article class="timeline-card">
+            <span class="timeline-marker">01</span>
+            <div>
+              <h3>პირველი შეხვედრა</h3>
+              <p>ჩემი თვალები უცებ გაანათა — ამ დღიდან ყველაფერი სხვა გახდა.</p>
+              <time>2022 წლის შემოდგომა</time>
+            </div>
+          </article>
+          <article class="timeline-card">
+            <span class="timeline-marker">02</span>
+            <div>
+              <h3>პირველი მოგზაურობა</h3>
+              <p>ერთად გაიგონეს ახალი ქალაქის ხმები და ერთმანეთის მხარდაჭერა ყველაზე ახლოდათ.</p>
+              <time>2023 წლის ზაფხული</time>
+            </div>
+          </article>
+          <article class="timeline-card">
+            <span class="timeline-marker">03</span>
+            <div>
+              <h3>საერთო მიზნები</h3>
+              <p>გახდნენ ერთმანეთის ძლიერი წყვილი, ოჯახური ღირებულებების და პროექტების გარშემო.</p>
+              <time>2024 წლის გაზაფხული</time>
+            </div>
+          </article>
+          <article class="timeline-card">
+            <span class="timeline-marker">04</span>
+            <div>
+              <h3>უსაზღვრო მომავალი</h3>
+              <p>დღეს ისინი ერთად სვავენ ოცნებებს და ახალი გზების ნაკვალევს ტოვებენ.</p>
+              <time>2025 წლის შემოდგომა</time>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="gallery" class="section gallery-section reveal delay-1">
+      <div class="container">
+        <h2>ჩვენი ფოტოები</h2>
+        <div class="gallery-grid">
+          <div class="gallery-item" role="button" tabindex="0" data-title="პირველი შეხვედრა" data-emoji="📸" data-description="ის დღე, როდესაც მათი თვალები ერთმანეთს შეხვდა.">
+            <div class="gallery-img gallery-placeholder gallery-placeholder--1">📸</div>
+            <div class="gallery-meta">
+              <h3>პირველი შეხვედრა</h3>
+              <p>ის დღე, როდესაც მათი თვალები ერთმანეთს შეხვდა.</p>
+            </div>
+          </div>
+          <div class="gallery-item" role="button" tabindex="0" data-title="ხეტიალები" data-emoji="💑" data-description="მომენტები, რომლებიც გულს კიდევ უფრო ახლოს ათქმევინებს.">
+            <div class="gallery-img gallery-placeholder gallery-placeholder--2">💑</div>
+            <div class="gallery-meta">
+              <h3>ხეტიალები</h3>
+              <p>მომენტები, რომლებიც გულს კიდევ უფრო ახლოს ათქმევინებს.</p>
+            </div>
+          </div>
+          <div class="gallery-item" role="button" tabindex="0" data-title="ყვავილები" data-emoji="🌹" data-description="ფურცლებივით ნაზი და სურნელოვანი ურთიერთობა.">
+            <div class="gallery-img gallery-placeholder gallery-placeholder--3">🌹</div>
+            <div class="gallery-meta">
+              <h3>ყვავილები</h3>
+              <p>ფურცლებივით ნაზი და სურნელოვანი ურთიერთობა.</p>
+            </div>
+          </div>
+          <div class="gallery-item" role="button" tabindex="0" data-title="ბზინვარე ღამეები" data-emoji="✨" data-description="თანამედროვე ცაზე საუკეთესო ვარსკვლავურად.">
+            <div class="gallery-img gallery-placeholder gallery-placeholder--4">✨</div>
+            <div class="gallery-meta">
+              <h3>ბზინვარე ღამეები</h3>
+              <p>თანამედროვე ცაზე საუკეთესო ვარსკვლავურად.</p>
+            </div>
+          </div>
+          <div class="gallery-item" role="button" tabindex="0" data-title="გულები" data-emoji="💕" data-description="ორი გულის ერთმანეთთან სინქრონული ცემა.">
+            <div class="gallery-img gallery-placeholder gallery-placeholder--5">💕</div>
+            <div class="gallery-meta">
+              <h3>გულები</h3>
+              <p>ორი გულის ერთმანეთთან სინქრონული ცემა.</p>
+            </div>
+          </div>
+          <div class="gallery-item" role="button" tabindex="0" data-title="ტორტი" data-emoji="🎂" data-description="გეგმა, ნამცეცები და ერთი დიდი გრძნობით შეკრული სურვილი.">
+            <div class="gallery-img gallery-placeholder gallery-placeholder--6">🎂</div>
+            <div class="gallery-meta">
+              <h3>ტორტი</h3>
+              <p>გეგმა, ნამცეცები და ერთი დიდი გრძნობით შეკრული სურვილი.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="adventures" class="section adventures-section reveal">
+      <div class="container">
+        <h2>ჩვენი თავგადასავლები</h2>
+        <div class="adventure-grid">
+          <article class="adventure-card">
+            <div class="card-icon">🌍</div>
+            <h3>მოგზაურობა მოსკოვში</h3>
+            <p class="date">2024 წლის გაზაფხული</p>
+            <p>თათია და დათუნა რუსეთის ულამაზეს ადგილებს ეძებდნენ და უზარმაზარი სიხარული გამოუჩნდათ თითოეულ გამფართოებულ მომენტში.</p>
+          </article>
+          <article class="adventure-card">
+            <div class="card-icon">⛰️</div>
+            <h3>მაღალი მწვერვალები</h3>
+            <p class="date">2023 წლის ზაფხული</p>
+            <p>კავკასიის მწვერვალებმა ეს წყვილი უფრო ახლოს მიიყვანა, გულში დარჩა მყუდრო ჰანგები და ახალი წარმოდგენები.</p>
+          </article>
+          <article class="adventure-card">
+            <div class="card-icon">🏖️</div>
+            <h3>ზღვაზე არდადეგები</h3>
+            <p class="date">2024 წლის აგვისტო</p>
+            <p>ძალა ზღვის ნიავში გათენებულ ღამეს, შორეული ჰორიზონტითა და თბილი ღიმილით, მათი სიყვარულის ახალი ეპიზოდია.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="wishes" class="section wishes-section reveal delay-1">
+      <div class="container wishes-wrapper">
+        <h2>ბედნიერების სურვილები</h2>
+        <div class="wishes-grid">
+          <div class="wishes-form card">
+            <h3 class="section-subtitle">გისურვეთ ბედნიერება 💕</h3>
+            <form id="wishForm">
+              <div class="form-group">
+                <label for="wishName">თქვენი სახელი</label>
+                <input type="text" id="wishName" maxlength="30" placeholder="მაგ: ჯონი" required>
+              </div>
+              <div class="form-group">
+                <label for="wishText">თქვენი სურვილი</label>
+                <textarea id="wishText" rows="4" maxlength="200" placeholder="დაწერეთ თქვენი სურვილი..." required></textarea>
+                <div class="helper-row">
+                  <span id="charCount">0 / 200</span>
+                </div>
+                <div id="wishStatus" class="wish-status" aria-live="polite"></div>
+              </div>
+              <div class="wish-actions">
+                <button type="submit" class="submit-btn">გაუგზავნე სურვილი ❤️</button>
+                <button type="button" class="clear-btn" id="clearWishesBtn">გასუფთავება</button>
+              </div>
+            </form>
+          </div>
+          <div class="wishes-display card" id="wishesDisplay"></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="future" class="section future-section reveal">
+      <div class="container">
+        <h2>მომავალი გეგმები</h2>
+        <div class="plans-grid">
+          <article class="plan-card">
+            <div class="plan-icon">💍</div>
+            <h3>დაქორწინება</h3>
+            <p>ერთად ცხოვრებისა და ახალი თავგადასავალის წერენ მთელი გულით.</p>
+            <div class="plan-progress">
+              <span>85%</span>
+              <div class="progress-track"><span class="progress-fill" data-progress="85"></span></div>
+            </div>
+          </article>
+          <article class="plan-card">
+            <div class="plan-icon">🏡</div>
+            <h3>ოჯახი</h3>
+            <p>ბედნიერება გაიზრდება, როდესაც მათი ოცნებები საერთო სახლს აწყობენ.</p>
+            <div class="plan-progress">
+              <span>60%</span>
+              <div class="progress-track"><span class="progress-fill" data-progress="60"></span></div>
+            </div>
+          </article>
+          <article class="plan-card">
+            <div class="plan-icon">🌍</div>
+            <h3>მოგზაურობები</h3>
+            <p>შეყვარებულები ერთად აღმოაჩენენ სამყაროს, რომელიც ყვავილობს ყოველი ნაბიჯით.</p>
+            <div class="plan-progress">
+              <span>72%</span>
+              <div class="progress-track"><span class="progress-fill" data-progress="72"></span></div>
+            </div>
+          </article>
+          <article class="plan-card">
+            <div class="plan-icon">📚</div>
+            <h3>განათლება</h3>
+            <p>გაოცებენ ერთმანეთს და ერთად იზრდებიან ღირებულებებით.</p>
+            <div class="plan-progress">
+              <span>50%</span>
+              <div class="progress-track"><span class="progress-fill" data-progress="50"></span></div>
+            </div>
+          </article>
+          <article class="plan-card">
+            <div class="plan-icon">💼</div>
+            <h3>ოჯახის ბიზნესი</h3>
+            <p>საოჯახო ბიზნესს გეგმავენ და სიყვარულით ქმნიან ძლიერ საფუძველს.</p>
+            <div class="plan-progress">
+              <span>42%</span>
+              <div class="progress-track"><span class="progress-fill" data-progress="42"></span></div>
+            </div>
+          </article>
+          <article class="plan-card">
+            <div class="plan-icon">🎯</div>
+            <h3>უსაზღვრო ბედნიერება</h3>
+            <p>მათი ყოველდღიური ამბავი ისევე ლამაზია, როგორც ოცნება, რომელიც არასოდეს მთავრდება.</p>
+            <div class="plan-progress">
+              <span>95%</span>
+              <div class="progress-track"><span class="progress-fill" data-progress="95"></span></div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div class="lightbox" id="galleryLightbox" aria-hidden="true">
+    <button type="button" class="lightbox-close" aria-label="დახურვა">×</button>
+    <div class="lightbox-panel">
+      <div class="lightbox-icon" id="lightboxIcon">📸</div>
+      <div>
+        <h3 id="lightboxTitle">სათაური</h3>
+        <p id="lightboxDescription">აღწერა</p>
+      </div>
+    </div>
+  </div>
+
+  <button class="back-to-top" id="backToTop" aria-label="უკან სათავეში">↑</button>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <p>&copy; 2026 თათია & დათუნა - სიყვარულის ისტორია</p>
+        <p class="footer-note">❤️ ეს პორტალი შექმნილია სიყვარულის პატივსაცემად და თითოეული მომენტის აღსანიშნავად.</p>
+      </div>
+      <div class="social-links">
+        <a href="#" title="Instagram">📱</a>
+        <a href="#" title="Facebook">💬</a>
+        <a href="#" title="WhatsApp">📞</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
